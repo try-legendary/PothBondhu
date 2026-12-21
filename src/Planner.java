@@ -26,11 +26,16 @@ public class Planner {
 
     public record Trip(List<String> stops, int minutes, int fare) {}
 
-    public List<Trip> find(String start, String end, Set<Integer> closed, boolean cheapest) {
+    List<Trip> allTrips(String start, String end, Set<Integer> closed) {
         List<Trip> trips = new ArrayList<>();
         if (start.equals(end)) return trips;
         explore(new ArrayList<>(List.of(start)), end, closed, 0, 0, trips);
 
+        return trips;
+    }
+
+    public List<Trip> find(String start, String end, Set<Integer> closed, boolean cheapest) {
+        List<Trip> trips = allTrips(start, end, closed);
         Comparator<Trip> time = Comparator.comparingInt(Trip::minutes);
         Comparator<Trip> cost = Comparator.comparingInt(Trip::fare);
         trips.sort(cheapest ? cost.thenComparing(time) : time.thenComparing(cost));

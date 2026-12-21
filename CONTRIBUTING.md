@@ -25,3 +25,7 @@ Keep candidate reports in GitHub Issues. A maintainer should check a dated opera
 Before releasing real routing, separate sample and verified networks, show source and freshness for each service, and hide disputed or stale data pending review. The app currently does not import reports. Do not post passenger details, private phone numbers, exact personal travel histories, credentials or unredacted tickets.
 
 The repository currently has no explicit open-source license. Public visibility alone does not grant broad reuse rights. Submit only work you have permission to contribute.
+
+## Update the browser demo
+
+Edit the source files in web, src or demo. Run `sh demo/build.sh` from the repository root and commit the generated docs files with your changes. Open `docs/index.html` locally to test the static version. Java enumerates the small example network at build time. The browser filters those paths when a visitor closes a road. Real city-scale route data will need a server-side search.

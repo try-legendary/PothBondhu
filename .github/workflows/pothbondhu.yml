@@ -18,3 +18,7 @@ jobs:
           distribution: temurin
           java-version: '17'
       - run: sh check.sh
+      - name: Verify the browser demo matches the source
+        run: |
+          sh demo/build.sh
+          git diff --exit-code -- docs

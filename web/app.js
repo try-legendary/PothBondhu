@@ -117,6 +117,7 @@ function showClosures() {
 }
 
 async function getText(url) {
+  if (typeof previewData === "function") return previewData(url);
   const response = await fetch(url);
   if (!response.ok) throw Error("Request failed");
   return response.text();

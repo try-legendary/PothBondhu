@@ -1,12 +1,30 @@
 # PothBondhu · পথবন্ধু
 
-Compare trips to NSU on a fictional nine-stop Dhaka network. The map is a diagram. Connections, fares and durations are examples only. Do not use them for real travel.
+[![Java checks](https://github.com/try-legendary/PothBondhu/actions/workflows/pothbondhu.yml/badge.svg)](https://github.com/try-legendary/PothBondhu/actions/workflows/pothbondhu.yml)
+
+**Would you spend 17 more minutes on the road to save ৳25?** Compare three ways to get from Mirpur 10 to North South University, then close a waterlogged road and see which routes remain.
+
+**[Try the interactive demo](https://try-legendary.github.io/PothBondhu/)** · [First contribution](https://github.com/try-legendary/PothBondhu/issues/1) · [Help verify a route](https://github.com/try-legendary/PothBondhu/issues/new?template=pothbondhu-route.yml)
+
+**বাংলায় ব্যবহার করুন।** ডেমোতে বাংলা বেছে নিন। মিরপুর ১০ থেকে এনএসইউ যাওয়ার সময় ও ভাড়া তুলনা করুন। কোনো রাস্তায় পানি জমলে সেটি বাদ দিয়ে বিকল্প পথ দেখুন।
+
+> This prototype uses nine Dhaka locations with fictional connections, times and fares. Please don't use it for travel. এটি নমুনা তথ্য। বাস্তব যাত্রার জন্য ব্যবহার করবেন না।
+
+[![PothBondhu showing three sample routes from Mirpur 10 to NSU](demo/planner.png)](https://try-legendary.github.io/PothBondhu/)
+
+## Help build the next version
+
+- **Know Bangla?** [Translate the remaining screen reader labels](https://github.com/try-legendary/PothBondhu/issues/1).
+- **Write JavaScript?** [Show the time and fare trade-off on each route](https://github.com/try-legendary/PothBondhu/issues/2).
+- **Commute to NSU?** [Document a service or transfer](https://github.com/try-legendary/PothBondhu/issues/new?template=pothbondhu-route.yml). Include a date and a public source or a first-hand observation.
 
 ## Run locally
 
-With JDK 17 or newer on Linux or macOS, run these commands from this folder.
+With JDK 17 or newer on Linux or macOS, run these commands.
 
 ```sh
+git clone https://github.com/try-legendary/PothBondhu.git
+cd PothBondhu
 sh build.sh
 java -jar PothBondhu.jar
 ```
