@@ -12,6 +12,14 @@
 
 [![PothBondhu showing three sample routes from Mirpur 10 to NSU](demo/planner.png)](https://try-legendary.github.io/PothBondhu/)
 
+## License and paid use
+
+PothBondhu is **source-available**. Anyone can contribute for free. Noncommercial use is free under the [community license](LICENSE). **Commercial use requires a separate paid agreement** with Sk. Rakinul Haque. [Request commercial terms](COMMERCIAL.md).
+
+সবাই বিনা খরচে অবদান রাখতে পারেন। বাণিজ্যিক ব্যবহারের আগে আলাদা অর্থপ্রদানের চুক্তি প্রয়োজন।
+
+Contributors keep ownership and must [explicitly allow paid sublicensing](CLA.md) before their work is merged.
+
 ## Help build the next version
 
 - **Know Bangla?** [Translate the remaining screen reader labels](https://github.com/try-legendary/PothBondhu/issues/1).

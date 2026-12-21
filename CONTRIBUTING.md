@@ -24,7 +24,11 @@ Keep candidate reports in GitHub Issues. A maintainer should check a dated opera
 
 Before releasing real routing, separate sample and verified networks, show source and freshness for each service, and hide disputed or stale data pending review. The app currently does not import reports. Do not post passenger details, private phone numbers, exact personal travel histories, credentials or unredacted tickets.
 
-The repository currently has no explicit open-source license. Public visibility alone does not grant broad reuse rights. Submit only work you have permission to contribute.
+## Contribution rights
+
+Anyone can contribute for free under the [community license](LICENSE). Read the [contributor agreement](CLA.md) and explicitly include its acceptance statement with your pull request. You keep ownership and allow the maintainer to license the contribution commercially without owing royalties to you.
+
+Maintainers must verify and record each author's acceptance before merging. Check rights for third-party code and data separately. Before importing material from an issue, obtain explicit permission covering both community and paid distribution or verify independent rights. An issue report alone is not consent.
 
 ## Update the browser demo
 

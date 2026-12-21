@@ -1,0 +1,14 @@
+name: Commercial license inquiry
+description: Ask the maintainer about paid use of PothBondhu.
+title: "[Commercial license] "
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Do not include private, financial or confidential information. An inquiry does not grant rights.
+  - type: textarea
+    id: use
+    attributes:
+      label: General intended use
+      description: Mention internal use, hosted service or redistribution and the project version if known.
+    validations:
+      required: true
